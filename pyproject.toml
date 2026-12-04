@@ -13,7 +13,7 @@ dependencies = [
     "pycurl ~=7.49.0",
     "pydantic ~=2.14.1",
     "pydantic-settings ~=2.16.0",
-    "uvicorn ~=0.54.0",
+    "uvicorn ~=0.55.0",
 ]
 
 [project.urls]
@@ -25,7 +25,7 @@ documentation = "https://github.com/app-sre/glitchtip-jira-bridge"
 dev = [
     "anyio ~=4.16.0",
     "boto3-stubs[dynamodb] ~=1.44.7",
-    "httpx2==2.16.2",
+    "httpx2==2.17.0",
     "mypy ~=2.1",
     "pytest ~=9.0",
     "pytest-cov ~=7.1.0",
